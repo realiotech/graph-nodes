@@ -1860,7 +1860,7 @@ dependencies = [
  "petgraph",
  "priority-queue",
  "prometheus",
- "prost",
+ "prost 0.14.3",
  "prost-types",
  "rand 0.8.5",
  "regex",
@@ -1904,7 +1904,7 @@ dependencies = [
  "graph",
  "graph-runtime-derive",
  "graph-runtime-wasm",
- "prost",
+ "prost 0.14.3",
  "prost-types",
  "serde",
  "sha2",
@@ -1934,7 +1934,7 @@ dependencies = [
  "hex",
  "itertools 0.13.0",
  "jsonrpc-core",
- "prost",
+ "prost 0.14.3",
  "prost-types",
  "semver",
  "serde",
@@ -1951,7 +1951,7 @@ dependencies = [
  "graph",
  "graph-runtime-derive",
  "graph-runtime-wasm",
- "prost",
+ "prost 0.14.3",
  "prost-types",
  "serde",
  "tonic-build",
@@ -1968,7 +1968,7 @@ dependencies = [
  "graph-runtime-wasm",
  "hex",
  "lazy_static",
- "prost",
+ "prost 0.14.3",
  "prost-types",
  "semver",
  "serde",
@@ -3870,7 +3870,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2796faa41db3ec313a31f7624d9286acf277b52de526150b7e69f3debf891ee5"
 dependencies = [
  "bytes",
- "prost-derive",
+ "prost-derive 0.13.5",
+]
+
+[[package]]
+name = "prost"
+version = "0.14.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d2ea70524a2f82d518bce41317d0fae74151505651af45faf1ffbd6fd33f0568"
+dependencies = [
+ "bytes",
+ "prost-derive 0.14.3",
 ]
 
 [[package]]
@@ -3886,7 +3896,7 @@ dependencies = [
  "once_cell",
  "petgraph",
  "prettyplease",
- "prost",
+ "prost 0.13.5",
  "prost-types",
  "regex",
  "syn 2.0.87",
@@ -3907,12 +3917,25 @@ dependencies = [
 ]
 
 [[package]]
+name = "prost-derive"
+version = "0.14.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "27c6023962132f4b30eb4c172c91ce92d933da334c59c23cddee82358ddafb0b"
+dependencies = [
+ "anyhow",
+ "itertools 0.13.0",
+ "proc-macro2",
+ "quote",
+ "syn 2.0.87",
+]
+
+[[package]]
 name = "prost-types"
 version = "0.13.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "52c2c1bf36ddb1a1c396b3601a3cec27c2462e45f07c386894ec3ccf5332bd16"
 dependencies = [
- "prost",
+ "prost 0.13.5",
 ]
 
 [[package]]
@@ -4957,7 +4980,7 @@ dependencies = [
  "pad",
  "pest",
  "pest_derive",
- "prost",
+ "prost 0.13.5",
  "prost-build",
  "prost-types",
  "substreams-macro",
@@ -4971,7 +4994,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0587b8d5dd7bffb0415d544c31e742c4cabdb81bbe9a3abfffff125185e4e9e8"
 dependencies = [
  "base64 0.13.1",
- "prost",
+ "prost 0.13.5",
  "prost-types",
  "substreams",
 ]
@@ -5001,7 +5024,7 @@ dependencies = [
  "bs58 0.4.0",
  "getrandom 0.2.15",
  "hex",
- "prost",
+ "prost 0.13.5",
  "prost-build",
  "prost-types",
 ]
@@ -5011,7 +5034,7 @@ name = "substreams-trigger-filter"
 version = "0.36.0"
 dependencies = [
  "hex",
- "prost",
+ "prost 0.14.3",
  "substreams",
  "substreams-entity-change",
  "substreams-near-core",
@@ -5533,7 +5556,7 @@ dependencies = [
  "hyper-util",
  "percent-encoding",
  "pin-project",
- "prost",
+ "prost 0.13.5",
  "rustls-native-certs 0.8.1",
  "rustls-pemfile",
  "socket2",
